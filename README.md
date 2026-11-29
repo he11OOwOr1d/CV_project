@@ -10,7 +10,7 @@ We **reproduced** the ensemble model of Kundu *et al.* (2021), *"Pneumonia detec
 | **Dataset** | Kermany pediatric chest X-rays: 5,856 images (1,583 normal, 4,273 pneumonia) |
 | **Model** | GoogLeNet + ResNet-18 + DenseNet-121, ImageNet-pretrained, fully fine-tuned, fused with tanh-weighted metrics |
 | **Evaluation** | 5-fold stratified cross-validation, 30 epochs, no test-fold checkpoint selection |
-| **Final paper** | [`ieee_report/main.pdf`](ieee_report/main.pdf) |
+| **Final paper** | [`IEEE_Report.pdf`](IEEE_Report.pdf) |
 | **Presentation** | [`milestone4/presentation/output/Milestone_4_H1_H3.pptx`](milestone4/presentation/output/Milestone_4_H1_H3.pptx) |
 
 > **No clinical claims.** This is a benchmark study on one pediatric, single-centre dataset. Nothing here supports diagnostic use.
@@ -51,11 +51,7 @@ Each experiment changes **one** thing compared with the reproduced baseline. We 
 ```
 .
 ├── README.md                     ← you are here
-├── ieee_report/                  Final IEEE-format paper (Milestone 5)
-│   ├── main.tex                    LaTeX source
-│   ├── main.pdf                    Compiled paper
-│   ├── IEEEtran.cls                Official IEEE class file (from CTAN)
-│   └── figures/                    Figures used in the paper
+├── IEEE_Report.pdf               Final IEEE-format paper (Milestone 5)
 │
 ├── kaggle_reproduction/          Code to reproduce the baseline (Milestone 2)
 │   ├── kundu_kaggle.py             Complete, resumable training + evaluation script
@@ -163,14 +159,6 @@ The script saves checkpoints and can resume, so you can run one fold per session
 
 You can re-run **H1 straight from this repository**, because all saved probabilities are included. H3 needs the trained model checkpoints, which are too large for Git, so first re-run step 2 to recreate them. See [`milestone4/README.md`](milestone4/README.md) for details.
 
-### 4. Rebuild the paper
-
-From inside `ieee_report/`, run this command twice:
-
-```bash
-pdflatex main.tex
-```
-
 ---
 
 ## Failure analysis (short version)
@@ -198,7 +186,7 @@ pdflatex main.tex
 | 2 | Baseline reproduction | `kaggle_reproduction/`, `kundu_reproduction/` |
 | 3 | Hypotheses and predictions, written before coding | `Reproducing-Kundu-et-al-2021-Milestones-2-and-3.pdf`, `milestone4/EXPERIMENT_PLAN.md` |
 | 4 | Implementation and ablation results | `milestone4/`, `Milestone-4-...pdf`, `.pptx` deck |
-| 5 | Failure analysis and IEEE paper | `ieee_report/main.pdf` |
+| 5 | Failure analysis and IEEE paper | `IEEE_Report.pdf` |
 
 ## Team
 
@@ -209,4 +197,3 @@ Department of Computer Science, Rishihood University
 
 - Base method and original code: R. Kundu *et al.*, [Ensemble-Pneumonia-Detection](https://github.com/Rohit-Kundu/Ensemble-Pneumonia-Detection) (MIT license; the notice is kept in `kaggle_reproduction/AUTHOR_LICENSE` and `milestone4/AUTHOR_LICENSE`). Our code is an independent re-implementation of their protocol.
 - Dataset: D. S. Kermany *et al.*, *Cell* 172(5), 2018 (CC BY 4.0).
-- `IEEEtran.cls` © Michael Shell, distributed under the LaTeX Project Public License.

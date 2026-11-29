@@ -24,3 +24,6 @@ ieee_report/*.out
 
 # OS
 .DS_Store
+
+# LaTeX source of the paper (kept locally; only the compiled PDF is published)
+ieee_report/
