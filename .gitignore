@@ -1,0 +1,26 @@
+# Dataset (8 GB, download separately from Kaggle / Mendeley)
+CellData/
+
+# Large derived image cache (~0.84 GB, rebuilt automatically by kundu_kaggle.py)
+*.npy
+
+# Course hand-outs (instructor material)
+CV_Student_Handout_Project*.docx
+CV_Sample_Flow.docx
+
+# Build / scratch folders
+**/.build/
+**/.chart-data-*/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# LaTeX intermediates
+ieee_report/*.aux
+ieee_report/*.log
+ieee_report/*.out
+
+# OS
+.DS_Store

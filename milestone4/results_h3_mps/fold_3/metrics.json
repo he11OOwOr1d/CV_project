@@ -1,0 +1,38 @@
+[
+  {
+    "configuration": "single_pass",
+    "fold": 3,
+    "accuracy": 0.9829205807002562,
+    "auc_probability": 0.9949227609542033,
+    "auc_hard": 0.9753969074830636,
+    "average_precision": 0.9974386884178085,
+    "specificity": 0.9589905362776026,
+    "precision_binary": 0.9848837209302326,
+    "recall_binary": 0.9918032786885246,
+    "f1_binary": 0.9883313885647608,
+    "precision_macro": 0.9811878411725118,
+    "recall_macro": 0.9753969074830635,
+    "f1_macro": 0.9782421274033994,
+    "precision_weighted": 0.982882706612218,
+    "recall_weighted": 0.9829205807002562,
+    "f1_weighted": 0.9828688850837164
+  },
+  {
+    "configuration": "tta_5views",
+    "fold": 3,
+    "accuracy": 0.9786507258753202,
+    "auc_probability": 0.9931774023153245,
+    "auc_hard": 0.9675104721518333,
+    "average_precision": 0.9960138610816665,
+    "specificity": 0.943217665615142,
+    "precision_binary": 0.9791907514450867,
+    "recall_binary": 0.9918032786885246,
+    "f1_binary": 0.985456660849331,
+    "precision_macro": 0.9781574672258113,
+    "recall_macro": 0.9675104721518333,
+    "f1_macro": 0.9726641249672017,
+    "precision_weighted": 0.9786313131914398,
+    "recall_weighted": 0.9786507258753202,
+    "f1_weighted": 0.9785305568789895
+  }
+]

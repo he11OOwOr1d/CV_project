@@ -1,0 +1,6 @@
+{
+  "corrected": 3,
+  "regressed": 1,
+  "net_fewer_errors": 2,
+  "exact_mcnemar_p": 0.625
+}

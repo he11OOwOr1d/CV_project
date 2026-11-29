@@ -1,0 +1,16 @@
+{
+  "primary_mean_accuracy": 0.984289848820908,
+  "baseline_mean_accuracy": 0.9827534297280991,
+  "accuracy_gain_percentage_points": 0.15364190928088828,
+  "baseline_component_hours": 2.1082067202859456,
+  "primary_component_hours": 1.5336573227246602,
+  "component_training_reduction_percent": 27.252991465815867,
+  "accuracy_retention_within_2pp": true,
+  "predicted_33_percent_training_reduction_met": false,
+  "inference_cost_status": "Not measured; two models need fewer forward passes, but no latency claim.",
+  "caveat": "All pair choices except predeclared DenseNet+ResNet are exploratory. Paired p-value assumes independent images, not independently validated here.",
+  "corrected": 18,
+  "regressed": 9,
+  "net_fewer_errors": 9,
+  "exact_mcnemar_p": 0.12207812070846558
+}

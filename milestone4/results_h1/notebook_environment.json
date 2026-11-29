@@ -1,0 +1,4 @@
+{
+  "torch": "2.9.0",
+  "device": "saved_probabilities_only"
+}

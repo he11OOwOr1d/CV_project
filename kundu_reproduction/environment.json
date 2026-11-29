@@ -1,0 +1,29 @@
+{
+  "device": "cuda",
+  "gpu_names": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "author_commit": "a071f3eebd30af4970fa0bfbf4d65b8b401d6874",
+  "argv": {
+    "data_root": "/kaggle/input/datasets/paultimothymooney/chest-xray-pneumonia/chest_xray",
+    "search_root": "/kaggle/input",
+    "output": "/kaggle/working/kundu_reproduction",
+    "epochs": 30,
+    "batch_size": 16,
+    "workers": 2,
+    "seed": 42,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "scheduler": "plateau",
+    "fp32": false,
+    "multi_gpu": false,
+    "deterministic": false,
+    "audit_only": false
+  }
+}

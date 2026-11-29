@@ -1,0 +1,10 @@
+model_a,model_b,both_wrong,a_wrong_b_correct
+googlenet,googlenet,115,0
+googlenet,resnet18,72,43
+googlenet,densenet121,72,43
+resnet18,googlenet,72,36
+resnet18,resnet18,108,0
+resnet18,densenet121,68,40
+densenet121,googlenet,72,31
+densenet121,resnet18,68,35
+densenet121,densenet121,103,0

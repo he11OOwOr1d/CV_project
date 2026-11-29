@@ -1,0 +1,16 @@
+{
+  "accuracy": 0.9827527322404371,
+  "auc_probability": 0.9972902026696888,
+  "auc_hard": 0.9786371816511115,
+  "average_precision": 0.99884470907481,
+  "specificity": 0.9696778269109286,
+  "precision_binary": 0.9887535145267105,
+  "recall_binary": 0.9875965363912942,
+  "f1_binary": 0.9881746868048238,
+  "precision_macro": 0.9776890998326248,
+  "recall_macro": 0.9786371816511115,
+  "f1_macro": 0.9781617678741874,
+  "precision_weighted": 0.9827716263912126,
+  "recall_weighted": 0.9827527322404371,
+  "f1_weighted": 0.9827612815223111
+}

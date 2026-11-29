@@ -1,0 +1,33 @@
+{
+  "experiment": "H1",
+  "groups": {
+    "baseline_3": [
+      "googlenet",
+      "resnet18",
+      "densenet121"
+    ],
+    "primary_DR": [
+      "densenet121",
+      "resnet18"
+    ],
+    "exploratory_GR": [
+      "googlenet",
+      "resnet18"
+    ],
+    "exploratory_GD": [
+      "googlenet",
+      "densenet121"
+    ],
+    "single_googlenet": [
+      "googlenet"
+    ],
+    "single_resnet18": [
+      "resnet18"
+    ],
+    "single_densenet121": [
+      "densenet121"
+    ]
+  },
+  "baseline_fingerprint": "b45be837b7c63699271313e01fa5974428349b8dfee8fefab0c6bb4192ab0d35",
+  "code_sha256": "b42f1cdb739ba71c5b67ee1c7ee4ba08aaa4688ea40ea19739869ba2b836028c"
+}

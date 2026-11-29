@@ -1,0 +1,17 @@
+[
+  {
+    "model": "googlenet",
+    "max_probability_difference": 0.004708319902420044,
+    "changed_identity_predictions": 0
+  },
+  {
+    "model": "resnet18",
+    "max_probability_difference": 0.008620381355285645,
+    "changed_identity_predictions": 0
+  },
+  {
+    "model": "densenet121",
+    "max_probability_difference": 0.005315899848937988,
+    "changed_identity_predictions": 0
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "epochs": 30,
+  "batch_size": 16,
+  "scheduler": "plateau",
+  "fp32": false,
+  "multi_gpu": false,
+  "deterministic": false,
+  "fingerprint": "b45be837b7c63699271313e01fa5974428349b8dfee8fefab0c6bb4192ab0d35",
+  "protocol": "pooled_5fold_fixed_final_epoch",
+  "models": [
+    "googlenet",
+    "resnet18",
+    "densenet121"
+  ],
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128"
+}

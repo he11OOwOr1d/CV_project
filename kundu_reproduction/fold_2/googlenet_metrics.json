@@ -1,0 +1,18 @@
+{
+  "fold": 2,
+  "model": "googlenet",
+  "accuracy": 0.9846285226302306,
+  "auc_probability": 0.9975952836531002,
+  "auc_hard": 0.9835105164784019,
+  "average_precision": 0.99908674946463,
+  "specificity": 0.9810725552050473,
+  "precision_binary": 0.9929245283018868,
+  "recall_binary": 0.9859484777517564,
+  "f1_binary": 0.9894242068155111,
+  "precision_macro": 0.9778864127577546,
+  "recall_macro": 0.9835105164784019,
+  "f1_macro": 0.9806496034077556,
+  "precision_weighted": 0.9847826279987444,
+  "recall_weighted": 0.9846285226302306,
+  "f1_weighted": 0.9846734821694676
+}

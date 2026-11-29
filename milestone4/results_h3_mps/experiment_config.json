@@ -1,0 +1,56 @@
+{
+  "experiment": "H3",
+  "views": [
+    [
+      "identity",
+      0,
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      "rotate_minus5",
+      -5,
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      "rotate_plus5",
+      5,
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      "translate_left4",
+      0,
+      [
+        -4,
+        0
+      ]
+    ],
+    [
+      "translate_right4",
+      0,
+      [
+        4,
+        0
+      ]
+    ]
+  ],
+  "batch_size": 16,
+  "fp32": false,
+  "device": "mps",
+  "frozen_weights": "baseline training-set fusion weights",
+  "models": [
+    "googlenet",
+    "resnet18",
+    "densenet121"
+  ],
+  "baseline_fingerprint": "b45be837b7c63699271313e01fa5974428349b8dfee8fefab0c6bb4192ab0d35",
+  "code_sha256": "b42f1cdb739ba71c5b67ee1c7ee4ba08aaa4688ea40ea19739869ba2b836028c"
+}

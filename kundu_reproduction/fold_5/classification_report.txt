@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+      NORMAL    0.96262   0.97785   0.97017       316
+   PNEUMONIA    0.99176   0.98596   0.98886       855
+
+    accuracy                        0.98377      1171
+   macro avg    0.97719   0.98191   0.97951      1171
+weighted avg    0.98390   0.98377   0.98381      1171

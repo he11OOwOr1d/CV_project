@@ -1,0 +1,18 @@
+{
+  "fold": 3,
+  "model": "resnet18",
+  "accuracy": 0.9803586678052946,
+  "auc_probability": 0.992942840889782,
+  "auc_hard": 0.9716568532568945,
+  "average_precision": 0.9956490995184023,
+  "specificity": 0.9526813880126183,
+  "precision_binary": 0.9825783972125436,
+  "recall_binary": 0.990632318501171,
+  "f1_binary": 0.9865889212827988,
+  "precision_macro": 0.9783859727998202,
+  "recall_macro": 0.9716568532568945,
+  "f1_macro": 0.9749531528264074,
+  "precision_weighted": 0.9803085448831955,
+  "recall_weighted": 0.9803586678052946,
+  "f1_weighted": 0.980289111546375
+}

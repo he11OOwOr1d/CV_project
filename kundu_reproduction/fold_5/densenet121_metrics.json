@@ -1,0 +1,18 @@
+{
+  "fold": 5,
+  "model": "densenet121",
+  "accuracy": 0.9837745516652434,
+  "auc_probability": 0.9984343770819453,
+  "auc_hard": 0.980909023613887,
+  "average_precision": 0.9994228543381963,
+  "specificity": 0.9746835443037974,
+  "precision_binary": 0.9906103286384976,
+  "recall_binary": 0.9871345029239766,
+  "f1_binary": 0.9888693614528412,
+  "precision_macro": 0.978063785008904,
+  "recall_macro": 0.9809090236138871,
+  "f1_macro": 0.9794740508051607,
+  "precision_weighted": 0.9838388379690672,
+  "recall_weighted": 0.9837745516652434,
+  "f1_weighted": 0.9837986216327438
+}
